@@ -204,12 +204,3 @@ class UsuarioLogin(BaseModel):
         if _EsValorPorDefecto(valor):
             raise ValueError("LA CONTRASEÑA NO PUEDE SER 'string'.")
         return valor
-
-
-# DTO PARA CONSULTAR USUARIOS REGISTRADOS (SIN CONTRASEÑA NI DATOS SENSIBLES)
-class UsuarioConsulta(BaseModel):
-    id: int = Field(..., description="IDENTIFICADOR ÚNICO DEL USUARIO.", examples=[1])
-    nombre: str = Field(..., description="NOMBRE COMPLETO DEL USUARIO.", examples=["Joan Sierra"])
-    identificacion: str = Field(..., description="NÚMERO DE IDENTIFICACIÓN DEL USUARIO.", examples=["1234567890"])
-    nombreUsuario: str = Field(..., description="NOMBRE DE USUARIO PARA INICIAR SESIÓN.", examples=["Joan"])
-    estado: bool = Field(..., description="INDICA SI LA CUENTA ESTÁ ACTIVA.", examples=[True])

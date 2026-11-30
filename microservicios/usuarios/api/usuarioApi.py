@@ -15,8 +15,7 @@ from microservicios.usuarios.servicio import usuarioServicio
 from microservicios.usuarios.api.dtos import (
     UsuarioRegistro,
     UsuarioActualizar,
-    UsuarioLogin,
-    UsuarioConsulta
+    UsuarioLogin
 )
 
 
